@@ -1,0 +1,13 @@
+# Vault data and logs
+vault/data/*
+vault/logs/*
+
+# Keep the directory structure
+!vault/data/.gitkeep
+!vault/logs/.gitkeep
+
+# Vault unseal keys (NEVER commit these!)
+*.keys
+unseal-keys.txt
+root-token.txt
+
